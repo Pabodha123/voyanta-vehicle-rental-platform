@@ -1,0 +1,28 @@
+VOYANTA FULL UPDATED PROJECT
+
+You can now run commands from this main folder because package.json is included at the root.
+
+1) Extract the zip.
+2) Open terminal in the main folder: voyanta-complete-fixed
+3) Run:
+   npm install
+   npm run dev
+
+Frontend direct option:
+   cd frontend
+   npm install
+   npm run dev
+
+Backend direct option:
+   cd backend
+   npm install
+   npm run dev
+
+Updated UI included:
+- New futuristic Virtual Showroom Hero Section
+- Dark luxury glassmorphism UI
+- AI Vehicle Match inside hero
+- Search widget
+- Interactive vehicle cards and smart sections
+- Signup/Login validation and demo fallback from the previous full update
+- Booking and payment UI from the previous full update

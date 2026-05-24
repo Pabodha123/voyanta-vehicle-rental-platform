@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body {
+    @apply bg-navy-dark text-white font-sans antialiased selection:bg-accent-blue selection:text-white;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+@layer utilities {
+  .glass-panel {
+    @apply bg-navy-card/80 backdrop-blur-md border border-white/10 shadow-xl;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-silver;
+  }
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-gold to-yellow-200;
+  }
+}
+/* Custom Scrollbar for Dark Theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-navy-dark;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-navy-medium rounded-full border border-navy-dark;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-accent-blue;
+}
+
+@layer base {
+  body {
+    background:
+      radial-gradient(circle at top left, rgba(59,130,246,.14), transparent 28rem),
+      radial-gradient(circle at bottom right, rgba(245,158,11,.08), transparent 24rem),
+      #0F172A;
+  }
+  body.light {
+    @apply bg-slate-50 text-navy-dark;
+  }
+  body.light .glass-panel {
+    @apply bg-white/80 border-slate-200/80 text-navy-dark shadow-xl;
+  }
+  body.light .text-white { color: #0F172A; }
+  body.light .text-silver { color: #475569; }
+  body.light .text-silver-light { color: #334155; }
+  body.light .bg-navy-dark { background-color: rgba(248,250,252,.92); }
+  body.light .bg-navy-card { background-color: rgba(255,255,255,.86); }
+  body.light .border-white\/10 { border-color: rgba(15,23,42,.12); }
+}
+
+@layer utilities {
+  .premium-gradient {
+    background: linear-gradient(135deg, rgba(59,130,246,.22), rgba(255,255,255,.06), rgba(245,158,11,.12));
+  }
+}
+
+@layer utilities {
+  .hero-aurora {
+    background:
+      radial-gradient(circle at 18% 18%, rgba(59,130,246,.36), transparent 28rem),
+      radial-gradient(circle at 72% 20%, rgba(14,165,233,.18), transparent 24rem),
+      radial-gradient(circle at 84% 80%, rgba(245,158,11,.13), transparent 24rem),
+      linear-gradient(135deg, #020617 0%, #0f172a 45%, #111827 100%);
+  }
+  .perspective-hero { perspective: 1200px; }
+  .preserve-3d { transform-style: preserve-3d; }
+  .showroom-scan {
+    background: linear-gradient(110deg, transparent 0%, rgba(255,255,255,.14) 45%, transparent 55%);
+    animation: showroom-scan 5.5s ease-in-out infinite;
+    transform: translateX(-120%);
+  }
+  .magnetic-btn:hover { box-shadow: 0 0 55px rgba(59,130,246,.45), inset 0 1px 0 rgba(255,255,255,.3); }
+}
+
+@keyframes showroom-scan {
+  0%, 22% { transform: translateX(-120%); opacity: 0; }
+  45% { opacity: .8; }
+  70%, 100% { transform: translateX(120%); opacity: 0; }
+}
+
+@layer base {
+  .luxury-page {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  .luxury-page .font-serif {
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+}
+
+@layer utilities {
+  .lux-gold-text {
+    background: linear-gradient(135deg, #f7e2ad 0%, #d8b06a 42%, #8f6428 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}

@@ -1,0 +1,10 @@
+Uploaded vehicle images have been merged into frontend/public/images/vehicles/ and connected to frontend/src/data/vehicles.ts.
+
+Run commands from this main folder:
+  npm install
+  npm run dev
+
+If you open frontend only:
+  cd frontend
+  npm install
+  npm run dev
